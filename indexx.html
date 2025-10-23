@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> تطوير تطبيقات الويب والمواقع</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+  body {
+   margin: 0;
+font-family: Tajawal, sans-serif;
+ color: white;
+ scroll-behavior: smooth;
+ overflow-x: hidden;
+ background: linear-gradient(135deg, #2b003f, #3d0070, #00008b, #1a0033);
+   position: relative;
+  }
+
+
+  
+
+  canvas {
+ position: fixed;
+        top:0; left:0;
+ width: 100%;
+   height: 100%;
+ z-index: -1;
+   pointer-events: none;
+  }
+ header {
+   position: fixed;
+    top: 0;
+   width: 100%;
+       background: rgba(0,0,0,0.5);
+    display: flex;
+ justify-content: center;
+    padding: 15px 0;
+ z-index: 1000;
+   backdrop-filter: blur(8px);
+  }
+ header nav a {
+ color: #f0cfff;
+ text-decoration: none;
+ margin: 0 20px;
+ font-size: 1.1em;
+ font-weight: bold;
+    transition: 0.3s;
+  }
+  header nav a:hover {
+ color: #fff;
+ text-shadow: 0 0 8px #f0cfff;
+  }
+
+  section {
+ padding: 100px 20px;
+ text-align: center;
+  }
+
+h1, h2 {
+ margin-bottom: 20px;
+ text-shadow: 0 0 10px rgba(255,255,255,0.3);
+  }
+
+.btn-custom {
+ background: linear-gradient(90deg, #5a00ff, #0033ff, #7a00ff);
+   color: white;
+ border-radius: 25px;
+   font-weight: bold;
+   transition: 0.3s;
+  }
+
+.btn-custom:hover {
+ opacity: 0.85;
+ transform: scale(1.05);
+  }
+
+  .card-box {
+ background: rgba(255,255,255,0.08);
+ border-radius: 20px;
+ padding: 25px;
+ margin-bottom: 25px;
+ transition: 0.3s;
+ box-shadow: 0 0 10px rgba(255,255,255,0.1);
+ }
+
+ .card-box:hover {
+ transform: scale(1.03);
+ box-shadow: 0 0 20px rgba(255,255,255,0.2);
+  }
+
+  #services h3 {
+ color: #f0cfff;
+ margin-bottom: 15px;
+  }
+
+  #services p {
+ color: #e6e6ff;
+ font-size: 1.05em;
+  }
+
+  footer {
+ text-align: center;
+ padding: 20px;
+ background: rgba(0,0,0,0.6);
+  }
+
+</style>
+</head>
+<body>
+<canvas id="bgCanvas"></canvas>
+<header>
+  <nav> <a href="#about">من نحن</a>
+ <a href="#services">خدماتنا</a>
+<a href="#contact">تواصل معنا</a>
+ </nav>
+</header>
+<section id="about">
+ <img src="logo.png" height="400" width="400" alt=" Logo">
+ <h1>FirdousCode</h1>
+<h4>مرحبا فيكم حيث نولد الافكار ونحول الاكواد الى فن يلامس المستقبل</h4>
+ <br> 
+<hr>
+  <h1>من نحن</h1>
+ <p>نحن فريق من الخبراء والمبدعين متخصصون في تصميم وتطوير تطبيقات الويب والموبايل بأعلى معايير الاحترافية والجودة نؤمن بأن كل فكرة لها القدرة على التغيير والإبداع لذا نعمل على تحويل الأفكار الابتكارية إلى حلول تقنية متكاملة تلبي احتياجات المستخدمين وتترك أثرا واضحا في عالم التكنولوجيا
+نركز على الدمج بين التصميم المبتكر وتجربة المستخدم السلسة مع الالتزام بأحدث المعايير البرمجية والتقنيات الحديثة لضمان تقديم مشاريع متميزة تواكب التطورات الرقمية المتسارعة
+هدفنا ليس مجرد بناء تطبيقات بل خلق تجارب رقمية فريدة تجمع بين الأداء الرائع والجمال البصري مع الاهتمام بالتفاصيل الصغيرة التي تحدث فرقا كبيرا نحن نؤمن بقوة التعاون والعمل الجماعي ونعتبر كل مشروع رحلة مشتركة بيننا وبين عملائنا لتحقيق النجاح والتميز معايير
+</p>
+<section id="intro-video" class="text-center my-5">
+   <div class="container">
+ <h2 class="mb-4 text-light">فيديو تعريفي</h2>
+ <video controls style="width: 100%; max-width: 900px; height: 500px; border-radius: 15px;">
+ <source src="video.mp4" type="video/mp4">
+ متصفحك لا يدعم عرض الفيديو.
+ </video>
+ </div>
+</section>
+<section id="services">
+<h2>خدماتنا</h2>
+ <div class="container">
+ <div class="row justify-content-center">
+<div class="col-md-4"> <div class="card-box">
+ <h3>تطوير تطبيقات الويب</h3>
+ <p> فريق  فردوس كود لا يقتصر على تطوير التطبيقات فحسب، بل نبتكر تجارب رقمية متكاملة تمزج بين الإبداع والتقنية نرافقك في كل مرحلة من رحلتك، بدءًا من صياغة الفكرة وحتى تحويلها إلى تطبيق ذكي وسلس الاستخدام يعكس هوية مشروعك ويواكب احتياجات جمهورك فريقنا جاهز لتحويل رؤيتك إلى تجربة رقمية متكاملة تنبض بالتميز والاحترافية.</p>
+ <a href="#contact" class="btn btn-custom mt-3 w-100">تواصل معنا</a>
+ </div>
+ </div>
+ <div class="col-md-4">
+ <div class="card-box">
+ <h3>تصميم مواقع الكترونية  </h3>
+ <p>نعتبر الموقع الإلكتروني مرآة لمشروعك أمام العالم، لذلك نحرص على تصميمه ليكون أكثر من مجرد مجموعة صفحات — نصنع هوية رقمية متكاملة تنقل رؤيتك وتدعم أهدافك. نهتم بأدق التفاصيل من حيث السرعة، الأداء، والتصميم العصري، لنوفّر لك موقعًا متجاوبًا يعمل بانسيابية على جميع الأجهزة، ويمنح زوّارك تجربة مميزة تعبّر عن احترافيتك وتُعزّز ثقتهم بعلامتك. </p>
+ <a href="#contact" class="btn btn-custom mt-3 w-100">تواصل معنا</a>
+</div>
+ </div>
+<div class="col-md-4">
+  <div class="card-box">
+<h3>متاجر  </h3>
+<p> متجرك الإلكتروني هو واجهتك أمام العالم، ونحن في فردوس كود نجعله أنيقًا، سريعًا، وبسيط الاستخدام.
+نعمل على إبراز منتجاتك بأسلوب احترافي يجذب العملاء ويجعل تجربة الشراء لديهم مريحة وآمنة.
+معنا، ستحصل على متجر يُعبّر عن علامتك التجارية ويُحقق نتائج ملموسة بثقة وذكاء. </p>
+  <a href="#contact" class="btn btn-custom mt-3 w-100">تواصل معنا</a>
+</div>
+ </div>
+ </div>
+ </div>
+</section>
+<section id="contact">
+ <h2>تواصل معنا</h2>
+ <div class="contact-info">
+ <p> الهاتف: <a href="tel:+966549464252" style="color:#f0cfff;">966549464252+</a></p>
+  <p> البريد: <a href="mailto:frdwshmwd93@gmail.com" style="color:#f0cfff;">frdwshmwd93@gmail.com</a></p>
+ <p> <a href="https://www.linkedin.com/in/%D9%81%D8%B1%D8%AF%D9%88%D8%B3-%D9%85%D8%AD%D9%85%D8%AF-656058348" target="_blank" style="color:#f0cfff;">LinkedIn</a></p>
+ <p> <a href="https://github.com/Fir20055" target="_blank" style="color:#f0cfff;">GitHub</a></p>
+ </div>
+</section>
+<footer> 2025     </footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+const canvas = document.getElementById('bgCanvas');
+const ctx = canvas.getContext('2d');
+let w = canvas.width = window.innerWidth;
+let h = canvas.height = window.innerHeight;
+const particles = [];
+const particleCount = 120;
+window.addEventListener('resize', () => {
+  w = canvas.width = window.innerWidth;
+  h = canvas.height = window.innerHeight;
+});
+for(let i=0;i<particleCount;i++){
+  particles.push({
+    x: Math.random()*w,
+    y: Math.random()*h,
+    vx: (Math.random()-0.5)*1.2,
+    vy: (Math.random()-0.5)*1.2,
+    size: Math.random()*3+1
+  });
+}
+let mouse = {x: w/2, y: h/2};
+window.addEventListener('mousemove', e => { mouse.x = e.clientX; mouse.y = e.clientY; });
+function animate(){
+  ctx.clearRect(0,0,w,h);
+ particles.forEach(p=>{
+ p.x += p.vx + (mouse.x - p.x)*0.002;
+  p.y += p.vy + (mouse.y - p.y)*0.002;
+ if(p.x<0) p.x=w;
+     if(p.x>w) p.x=0;
+ if(p.y<0) p.y=h;
+   if(p.y>h) p.y=0;
+ ctx.beginPath();
+ ctx.arc(p.x,p.y,p.size,0,Math.PI*2);
+ ctx.fillStyle = "rgba(255,255,255,0.3)";
+ ctx.fill();
+ particles.forEach(p2=>{
+ const dx = p.x-p2.x;
+ const dy = p.y-p2.y;
+ const dist = Math.sqrt(dx*dx + dy*dy);
+ if(dist<120){
+ ctx.beginPath();
+ ctx.strokeStyle="rgba(255,255,255,"+(1-dist/120)*0.2+")";
+ ctx.moveTo(p.x,p.y);
+ ctx.lineTo(p2.x,p2.y);
+ ctx.stroke();
+ }
+    });
+  });
+  requestAnimationFrame(animate);
+}
+animate();
+</script>
+</body>
+</html>
